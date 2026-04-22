@@ -1,0 +1,19 @@
+{
+  "skill_name": "gh-vibe",
+  "evals": [
+    {
+      "id": 1,
+      "name": "annual-sun-hours-on-massing",
+      "prompt": "我想在 Grasshopper 里做一个建筑体量的年日照分析。输入是一个 Brep 建筑体量和一些分析点(代表需要检查日照的位置),输出每个分析点的年累计日照小时数。我用的是 Rhino 8,能给我个思路吗?",
+      "expected_behavior": "Step 2 应该直接命中 Ladybug Tools 生态 (Ladybug / Honeybee)。With-skill 版本应该先做轻量 framing,然后给出 Ladybug 的 Sunlight Hours / Direct Sun Hours 组件作为现成方案,附带插件安装来源、所需 EPW 气象文件、基本连线方式,并给出 '直接用插件' 的路线建议。不应该一上来就写一大段 GHPython 自己算太阳角度。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "layer-prefix-grouping-to-tree",
+      "prompt": "我 Rhino 里有一堆多段线,图层名是 '功能-卧室'、'功能-客厅'、'结构-柱'、'结构-梁' 这种 '前缀-子类' 格式。想写一个 GHPython,按前缀把曲线分组输出成 DataTree,每个前缀一个分支,分支路径按前缀字母顺序编号。子类先不管。Rhino 7,GHPython 组件默认设置就行。",
+      "expected_behavior": "Step 2 应该找不到直接现成的方案(这是字符串解析 + tree 构造的自定义逻辑,没有插件专门做这个)。With-skill 版本应该诚实说 '没搜到足够合适的方案',然后进入 Step 3 (完整 brief)、Step 4 (pseudocode)、Step 5 (incremental code),而不是一上来就写完整脚本。应当提醒: RhinoDoc vs ghdoc 切换、图层名大小写/空格、DataTree 构造方式、GHPython 输入 List access 模式。",
+      "files": []
+    }
+  ]
+}
